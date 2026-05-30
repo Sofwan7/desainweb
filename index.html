@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nord — Timeless Design For Modern Living</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== PROMO BANNER ===== -->
+  <div class="promo-banner" id="promoBanner">
+    <span class="promo-tag">Limited Time Offer</span>
+    <p><strong>Spring Collection Sale</strong> — Save up to 40% on select furniture pieces</p>
+    <div class="promo-btns">
+      <a href="#" class="btn-promo-primary">Shop Sale Now</a>
+      <a href="#" class="btn-promo-ghost">View All Deals</a>
+    </div>
+    <button class="promo-close" id="promoClose" aria-label="Close">&times;</button>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">◈</span>
+        <span>nord</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="bestseller.html">Best Seller</a></li>
+        <li><a href="testimoni.html">Testimoni</a></li>
+      </ul>
+      <div class="nav-search">
+        <input type="text" placeholder="Search for furniture..." id="searchInput" />
+        <span class="search-icon">⌕</span>
+      </div>
+      <div class="nav-actions">
+        <button class="nav-icon-btn" aria-label="Wishlist" id="wishlistBtn">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="badge" id="wishlistBadge">0</span>
+        </button>
+        <button class="nav-icon-btn" aria-label="Cart" id="cartBtn">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="badge" id="cartBadge">0</span>
+        </button>
+        <button class="nav-icon-btn" aria-label="Account">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </button>
+        <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="shop.html">Shop</a>
+      <a href="bestseller.html">Best Seller</a>
+      <a href="testimoni.html">Testimoni</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <span class="hero-tag animate-in" style="--delay:0.1s">New Spring Collection 2026</span>
+      <h1 class="hero-title animate-in" style="--delay:0.25s">
+        Timeless Design<br>For Modern Living
+      </h1>
+      <p class="hero-desc animate-in" style="--delay:0.4s">
+        Discover our curated collection of Scandinavian-inspired furniture.<br>Crafted with care, designed for life.
+      </p>
+      <div class="hero-cta animate-in" style="--delay:0.55s">
+        <a href="#categories" class="btn-primary">Explore Collection</a>
+        <a href="#story" class="btn-ghost">Learn More</a>
+      </div>
+      <div class="hero-stats animate-in" style="--delay:0.7s">
+        <div class="stat"><strong>500+</strong><span>Products</span></div>
+        <div class="stat"><strong>15K+</strong><span>Happy Customers</span></div>
+        <div class="stat"><strong>4.9</strong><span>Average Rating</span></div>
+      </div>
+    </div>
+    <div class="hero-image animate-in" style="--delay:0.3s">
+      <!-- Foto kursi Skandinavia modern -->
+      <img
+        src="img/halamanutama.jpeg"
+        alt="Modern Scandinavian Living Room Sofa"
+        class="hero-photo"
+        loading="eager"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+      />
+      <div class="hero-photo-fallback">🛋️</div>
+      <div class="hero-float-badge">
+        <span>★ 4.9</span>
+        <p>Top Rated 2026</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRUST BAR ===== -->
+  <div class="trust-bar">
+    <div class="trust-item">
+      <span class="trust-icon">🚚</span>
+      <div><strong>Free Delivery</strong><p>Belanja di atas Rp500.000</p></div>
+    </div>
+    <div class="trust-item">
+      <span class="trust-icon">🛡️</span>
+      <div><strong>5 Year Warranty</strong><p>Quality guaranteed</p></div>
+    </div>
+    <div class="trust-item">
+      <span class="trust-icon">✦</span>
+      <div><strong>Premium Quality</strong><p>Curated selection</p></div>
+    </div>
+    <div class="trust-item">
+      <span class="trust-icon">💰</span>
+      <div><strong>Best Price</strong><p>Price match promise</p></div>
+    </div>
+  </div>
+
+  <!-- ===== CATEGORIES ===== -->
+  <section class="categories section" id="categories">
+    <div class="section-label">EXPLORE OUR RANGE</div>
+    <h2 class="section-title">Shop by Category</h2>
+    <div class="categories-grid">
+
+      <!-- Living Room: sofa/ruang tamu -->
+      <a href="#" class="category-card">
+        <div class="cat-img-wrap">
+          <img src="img/livingroom.jpeg" alt="Living Room Furniture" class="cat-photo" loading="lazy" onerror="this.style.display='none'"/>
+          <div class="cat-overlay">Browse Collection →</div>
+        </div>
+        <div class="cat-info">
+          <h3>Living Room</h3>
+          <p>120+ items</p>
+        </div>
+      </a>
+
+      <!-- Bedroom: tempat tidur -->
+      <a href="#" class="category-card">
+        <div class="cat-img-wrap">
+          <img src="img/bedroom.jpeg" alt="Bedroom Furniture" class="cat-photo" loading="lazy" onerror="this.style.display='none'"/>
+          <div class="cat-overlay">Browse Collection →</div>
+        </div>
+        <div class="cat-info">
+          <h3>Bedroom</h3>
+          <p>85+ items</p>
+        </div>
+      </a>
+
+      <!-- Dining: meja makan -->
+      <a href="#" class="category-card">
+        <div class="cat-img-wrap">
+          <img src="img/diningroom.jpeg" alt="Dining Room Furniture" class="cat-photo" loading="lazy" onerror="this.style.display='none'"/>
+          <div class="cat-overlay">Browse Collection →</div>
+        </div>
+        <div class="cat-info">
+          <h3>Dining</h3>
+          <p>65+ items</p>
+        </div>
+      </a>
+
+      <!-- Office: meja kerja -->
+      <a href="#" class="category-card">
+        <div class="cat-img-wrap">
+          <img src="img/office.jpeg" alt="Office Furniture" class="cat-photo" loading="lazy" onerror="this.style.display='none'"/>
+          <div class="cat-overlay">Browse Collection →</div>
+        </div>
+        <div class="cat-info">
+          <h3>Office</h3>
+          <p>45+ items</p>
+        </div>
+      </a>
+
+      <!-- Outdoor: kursi/meja taman -->
+      <a href="#" class="category-card">
+        <div class="cat-img-wrap">
+          <img src="img/outdoor.jpeg" alt="Outdoor Furniture" class="cat-photo" loading="lazy" onerror="this.style.display='none'"/>
+          <div class="cat-overlay">Browse Collection →</div>
+        </div>
+        <div class="cat-info">
+          <h3>Outdoor</h3>
+          <p>30+ items</p>
+        </div>
+      </a>
+
+      <!-- Storage: lemari/rak -->
+      <a href="#" class="category-card">
+        <div class="cat-img-wrap">
+          <img src="img/storage.jpeg" alt="Storage Furniture" class="cat-photo" loading="lazy" onerror="this.style.display='none'"/>
+          <div class="cat-overlay">Browse Collection →</div>
+        </div>
+        <div class="cat-info">
+          <h3>Storage</h3>
+          <p>55+ items</p>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ===== STORY ===== -->
+  <section class="story section" id="story">
+    <div class="story-content">
+      <div class="section-label">OUR STORY</div>
+      <h2 class="story-title">Crafting Comfort<br><em>Since 2015</em></h2>
+      <p class="story-text">
+        We believe that great furniture should be both beautiful and functional. Each piece in our collection is carefully curated to bring Scandinavian simplicity and warmth into your home.
+      </p>
+      <p class="story-text">
+        From sustainably sourced materials to timeless designs, we're committed to creating furniture that lasts for generations.
+      </p>
+      <div class="story-stats">
+        <div class="story-stat">
+          <strong class="counter" data-target="11">0</strong><span>+</span>
+          <p>Years Experience</p>
+        </div>
+        <div class="story-stat">
+          <strong class="counter" data-target="100">0</strong><span>%</span>
+          <p>Sustainable</p>
+        </div>
+      </div>
+      <a href="#" class="btn-outline">Our Story →</a>
+    </div>
+    <div class="story-images">
+      <!-- Material kayu -->
+      <div class="story-img story-img-tl">
+        <img src="img/ourstory1.jpeg" alt="Wood crafting" loading="lazy" onerror="this.style.display='none'"/>
+      </div>
+      <!-- Workshop pembuatan -->
+      <div class="story-img story-img-tr">
+        <img src="img/ourstory2.jpeg" alt="Furniture crafting workshop" loading="lazy" onerror="this.style.display='none'"/>
+      </div>
+      <!-- Hutan/kayu sustainable -->
+      <div class="story-img story-img-bl">
+        <img src="img/ourstory4.jpeg" alt="Sustainable forest" loading="lazy" onerror="this.style.display='none'"/>
+      </div>
+      <!-- Ruang tamu indah -->
+      <div class="story-img story-img-br">
+        <img src="img/ourstory3.jpeg" alt="Beautiful home interior" loading="lazy" onerror="this.style.display='none'"/>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== NEWSLETTER ===== -->
+  <section class="newsletter section">
+    <div class="newsletter-inner">
+      <div class="newsletter-icon">✉</div>
+      <h2>Stay in the Loop</h2>
+      <p>Get exclusive access to new arrivals, special offers, and design inspiration.</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Enter your email address" id="emailInput" />
+        <button class="btn-primary" id="subscribeBtn">Subscribe</button>
+      </div>
+      <p class="newsletter-note">Join 50,000+ subscribers. Unsubscribe anytime.</p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-icon">◈</span> nord
+        </div>
+        <p class="footer-tagline">Creating beautiful, sustainable furniture for modern living. Quality craftsmanship meets Scandinavian design.</p>
+        <div class="footer-contact">
+          <p>📞 +1 (555) 123-4567</p>
+          <p>✉ hello@nordhome.com</p>
+          <p>📍 123 Design Avenue, Stockholm</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#">Living Room</a></li>
+            <li><a href="#">Bedroom</a></li>
+            <li><a href="#">Dining Room</a></li>
+            <li><a href="#">Office</a></li>
+            <li><a href="#">Outdoor</a></li>
+            <li><a href="#">Storage</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Return &amp; Exchanges</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#">Care Instructions</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Nord Home. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+      <div class="social-links">
+        <a href="#" aria-label="Facebook" class="social-btn">f</a>
+        <a href="#" aria-label="Instagram" class="social-btn">in</a>
+        <a href="#" aria-label="Twitter" class="social-btn">𝕏</a>
+        <a href="#" aria-label="LinkedIn" class="social-btn">li</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== CART DRAWER ===== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Keranjang <span id="cartCount">(0)</span></h3>
+      <button class="cart-close" id="cartClose">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">
+        <span>🛒</span>
+        <p>Keranjang masih kosong</p>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total:</span>
+        <strong id="cartTotal">Rp 0</strong>
+      </div>
+      <button class="btn-primary full-width">Lanjut ke Checkout</button>
+    </div>
+  </div>
+
+  <!-- ===== WISHLIST DRAWER ===== -->
+  <div class="cart-overlay" id="wishlistOverlay"></div>
+  <div class="cart-drawer" id="wishlistDrawer" style="right:-420px">
+    <div class="cart-header">
+      <h3>Wishlist <span id="wishlistCount">(0)</span></h3>
+      <button class="cart-close" id="wishlistClose">&times;</button>
+    </div>
+    <div class="cart-items" id="wishlistItems">
+      <div class="cart-empty"><span>♡</span><p>Wishlist masih kosong</p></div>
+    </div>
+  </div>
+
+  <!-- ===== TOAST ===== -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

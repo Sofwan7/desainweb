@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Testimoni — Nord Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <style>
+    .page-hero {
+      padding: calc(var(--nav-h) + 60px) 40px 60px;
+      max-width: var(--container);
+      margin: 0 auto;
+    }
+    .page-hero .breadcrumb {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+    .page-hero .breadcrumb a { color: var(--accent); }
+    .page-hero .breadcrumb span { margin: 0 6px; }
+    .active-nav { color: var(--accent) !important; font-weight: 500; }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">◈</span>
+        <span>nord</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="bestseller.html">Best Seller</a></li>
+        <li><a href="testimoni.html" class="active-nav">Testimoni</a></li>
+      </ul>
+      <div class="nav-search">
+        <input type="text" placeholder="Search for furniture..." id="searchInput" />
+        <span class="search-icon">⌕</span>
+      </div>
+      <div class="nav-actions">
+        <button class="nav-icon-btn" aria-label="Wishlist" id="wishlistBtn">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="badge" id="wishlistBadge">0</span>
+        </button>
+        <button class="nav-icon-btn" aria-label="Cart" id="cartBtn">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="badge" id="cartBadge">0</span>
+        </button>
+        <button class="nav-icon-btn" aria-label="Account">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </button>
+        <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="shop.html">Shop</a>
+      <a href="bestseller.html">Best Seller</a>
+      <a href="testimoni.html">Testimoni</a>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <div class="page-hero">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a><span>›</span>Testimoni
+    </div>
+    <div class="section-label">TESTIMONIALS</div>
+    <h1 class="section-title">What Our Customers Say</h1>
+    <p class="section-sub" style="margin-top:-32px;margin-bottom:0;color:var(--text-muted)">Over 15,000 happy customers and counting</p>
+  </div>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials section" id="testimonials" style="padding-top:40px">
+    <div class="testimonials-grid">
+
+      <div class="testimonial-card card-green">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-quote">"Exceptional quality and timeless design. Every piece feels carefully crafted."</p>
+        <div class="t-author">
+          <img src="https://i.pravatar.cc/80?img=47" alt="Sarah Johnson" class="t-avatar-img" loading="lazy"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="t-avatar" style="display:none">SJ</div>
+          <div><strong>Sarah Johnson</strong><span>Interior Designer</span></div>
+        </div>
+      </div>
+
+      <div class="testimonial-card card-pink">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-quote">"The furniture transformed my living space. Delivery was seamless and professional."</p>
+        <div class="t-author">
+          <img src="https://i.pravatar.cc/80?img=12" alt="Michael Chen" class="t-avatar-img" loading="lazy"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="t-avatar" style="display:none">MC</div>
+          <div><strong>Michael Chen</strong><span>Homeowner</span></div>
+        </div>
+      </div>
+
+      <div class="testimonial-card card-yellow">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-quote">"Perfect blend of form and function. Highly recommend for modern interiors."</p>
+        <div class="t-author">
+          <img src="https://i.pravatar.cc/80?img=32" alt="Emma Williams" class="t-avatar-img" loading="lazy"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="t-avatar" style="display:none">EW</div>
+          <div><strong>Emma Williams</strong><span>Architect</span></div>
+        </div>
+      </div>
+
+      <div class="testimonial-card card-green">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-quote">"I've bought three pieces now — each one is better than the last. The oak finish is stunning in person."</p>
+        <div class="t-author">
+          <img src="https://i.pravatar.cc/80?img=5" alt="Lena Müller" class="t-avatar-img" loading="lazy"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="t-avatar" style="display:none">LM</div>
+          <div><strong>Lena Müller</strong><span>Blogger</span></div>
+        </div>
+      </div>
+
+      <div class="testimonial-card card-pink">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-quote">"Customer service was incredible. They helped me pick the right sofa for my small apartment."</p>
+        <div class="t-author">
+          <img src="https://i.pravatar.cc/80?img=25" alt="James Park" class="t-avatar-img" loading="lazy"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="t-avatar" style="display:none">JP</div>
+          <div><strong>James Park</strong><span>Student</span></div>
+        </div>
+      </div>
+
+      <div class="testimonial-card card-yellow">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-quote">"Fast shipping and the packaging was so careful. Everything arrived in perfect condition."</p>
+        <div class="t-author">
+          <img src="https://i.pravatar.cc/80?img=44" alt="Aiko Tanaka" class="t-avatar-img" loading="lazy"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="t-avatar" style="display:none">AT</div>
+          <div><strong>Aiko Tanaka</strong><span>Photographer</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>© 2026 Nord Home. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Keranjang <span id="cartCount">(0)</span></h3>
+      <button class="cart-close" id="cartClose">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty"><span>🛒</span><p>Keranjang masih kosong</p></div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total:</span><strong id="cartTotal">Rp 0</strong>
+      </div>
+      <button class="btn-primary full-width">Lanjut ke Checkout</button>
+    </div>
+  </div>
+
+  <div class="cart-overlay" id="wishlistOverlay"></div>
+  <div class="cart-drawer" id="wishlistDrawer" style="right:-420px">
+    <div class="cart-header">
+      <h3>Wishlist <span id="wishlistCount">(0)</span></h3>
+      <button class="cart-close" id="wishlistClose">&times;</button>
+    </div>
+    <div class="cart-items" id="wishlistItems">
+      <div class="cart-empty"><span>♡</span><p>Wishlist masih kosong</p></div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

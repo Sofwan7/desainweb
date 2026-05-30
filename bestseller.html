@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Sellers — Nord Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <style>
+    .page-hero {
+      padding: calc(var(--nav-h) + 60px) 40px 60px;
+      max-width: var(--container);
+      margin: 0 auto;
+    }
+    .page-hero .breadcrumb {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+    .page-hero .breadcrumb a { color: var(--accent); }
+    .page-hero .breadcrumb span { margin: 0 6px; }
+    .active-nav { color: var(--accent) !important; font-weight: 500; }
+
+    .product-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .product-actions .btn-cart {
+      flex: 1;
+      font-size: 13px;
+      padding: 10px 8px;
+    }
+    .btn-buy-now {
+      flex: 1;
+      padding: 10px 8px;
+      font-size: 13px;
+      font-family: var(--font-sans);
+      font-weight: 500;
+      border: 1.5px solid var(--accent);
+      background: transparent;
+      color: var(--accent);
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+    .btn-buy-now:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">◈</span>
+        <span>nord</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="bestseller.html" class="active-nav">Best Seller</a></li>
+        <li><a href="testimoni.html">Testimoni</a></li>
+      </ul>
+      <div class="nav-search">
+        <input type="text" placeholder="Search for furniture..." id="searchInput" />
+        <span class="search-icon">⌕</span>
+      </div>
+      <div class="nav-actions">
+        <button class="nav-icon-btn" aria-label="Wishlist" id="wishlistBtn">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="badge" id="wishlistBadge">0</span>
+        </button>
+        <button class="nav-icon-btn" aria-label="Cart" id="cartBtn">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="badge" id="cartBadge">0</span>
+        </button>
+        <button class="nav-icon-btn" aria-label="Account">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </button>
+        <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="shop.html">Shop</a>
+      <a href="bestseller.html">Best Seller</a>
+      <a href="testimoni.html">Testimoni</a>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <div class="page-hero">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a><span>›</span>Best Sellers
+    </div>
+    <div class="section-label">CUSTOMER FAVORITES</div>
+    <h1 class="section-title">Best Sellers</h1>
+  </div>
+
+  <!-- ===== PRODUCTS ===== -->
+  <section class="bestsellers section" id="bestsellers" style="padding-top:0">
+    <div class="products-grid">
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="img/minimalistoakchair.jpeg" alt="Minimalist Oak Chair" class="product-photo" loading="lazy"
+            onerror="this.style.display='none'; this.parentElement.querySelector('.product-emoji-fallback').style.display='flex';"/>
+          <div class="product-emoji-fallback">🪑</div>
+          <button class="product-wishlist" data-id="1" aria-label="Add to wishlist">♡</button>
+          <span class="product-badge">Best Seller</span>
+        </div>
+        <div class="product-info">
+          <h3>Minimalist Oak Chair</h3>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span>
+            <span class="review-count">4.8 (245 reviews)</span>
+          </div>
+          <div class="product-price">
+            <span class="price-current">Rp 4.500.000</span>
+            <span class="price-old">Rp 5.999.000</span>
+            <span class="price-save">Hemat Rp 1.499.000</span>
+          </div>
+          <div class="product-actions">
+          <button class="btn-cart" data-id="1" data-name="Minimalist Oak Chair" data-price="4500000">🛒 Keranjang</button>
+          <button class="btn-buy-now" data-id="1" data-name="Minimalist Oak Chair" data-price="4500000">Beli Sekarang</button>
+        </div>
+        </div>
+      </div>
+
+      <div class="product-card featured">
+        <div class="product-img-wrap">
+          <img src="img/coffeetable.jpeg" alt="Nordic Coffee Table" class="product-photo" loading="lazy"
+            onerror="this.style.display='none'; this.parentElement.querySelector('.product-emoji-fallback').style.display='flex';"/>
+          <div class="product-emoji-fallback">☕</div>
+          <button class="product-wishlist" data-id="2" aria-label="Add to wishlist">♡</button>
+          <span class="product-badge new">New</span>
+        </div>
+        <div class="product-info">
+          <h3>Nordic Coffee Table</h3>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span>
+            <span class="review-count">4.9 (245 reviews)</span>
+          </div>
+          <div class="product-price">
+            <span class="price-current">Rp 6.750.000</span>
+          </div>
+          <div class="product-actions">
+          <button class="btn-cart" data-id="2" data-name="Nordic Coffee Table" data-price="6750000">🛒 Keranjang</button>
+          <button class="btn-buy-now" data-id="2" data-name="Nordic Coffee Table" data-price="6750000">Beli Sekarang</button>
+        </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="img/modernbookshelf.jpeg" alt="Modern Bookshelf" class="product-photo" loading="lazy"
+            onerror="this.style.display='none'; this.parentElement.querySelector('.product-emoji-fallback').style.display='flex';"/>
+          <div class="product-emoji-fallback">📚</div>
+          <button class="product-wishlist" data-id="3" aria-label="Add to wishlist">♡</button>
+        </div>
+        <div class="product-info">
+          <h3>Modern Bookshelf</h3>
+          <div class="product-rating">
+            <span class="stars">★★★★☆</span>
+            <span class="review-count">4.6 (245 reviews)</span>
+          </div>
+          <div class="product-price">
+            <span class="price-current">Rp 8.999.000</span>
+          </div>
+          <div class="product-actions">
+          <button class="btn-cart" data-id="3" data-name="Modern Bookshelf" data-price="8999000">🛒 Keranjang</button>
+          <button class="btn-buy-now" data-id="3" data-name="Modern Bookshelf" data-price="8999000">Beli Sekarang</button>
+        </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>© 2026 Nord Home. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Keranjang <span id="cartCount">(0)</span></h3>
+      <button class="cart-close" id="cartClose">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty"><span>🛒</span><p>Keranjang masih kosong</p></div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total:</span><strong id="cartTotal">Rp 0</strong>
+      </div>
+      <button class="btn-primary full-width">Lanjut ke Checkout</button>
+    </div>
+  </div>
+
+  <div class="cart-overlay" id="wishlistOverlay"></div>
+  <div class="cart-drawer" id="wishlistDrawer" style="right:-420px">
+    <div class="cart-header">
+      <h3>Wishlist <span id="wishlistCount">(0)</span></h3>
+      <button class="cart-close" id="wishlistClose">&times;</button>
+    </div>
+    <div class="cart-items" id="wishlistItems">
+      <div class="cart-empty"><span>♡</span><p>Wishlist masih kosong</p></div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
